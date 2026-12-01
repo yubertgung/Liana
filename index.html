@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Лиана Самигуллина — финансовый директор на аутсорсинге</title>
+<meta name="description" content="Финансовый директор на аутсорсинге. Управленческая отчётность, финансовое планирование, оптимизация налогов. Опыт 14 лет.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0b1f3a;
+  --navy-2:#12294a;
+  --navy-3:#1b3760;
+  --gold:#c3a46a;
+  --gold-soft:#e6d8bb;
+  --beige:#f5f0e6;
+  --white:#ffffff;
+  --text:#1a2536;
+  --muted:#5d6b80;
+  --font:"Manrope","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--font);color:var(--text);background:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 28px;border-radius:2px;font:600 15px/1 var(--font);letter-spacing:.02em;border:1px solid var(--gold);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.btn-gold{background:var(--gold);color:var(--navy)}
+.btn-gold:hover{background:var(--gold-soft);border-color:var(--gold-soft)}
+.btn-line{background:transparent;color:var(--gold)}
+.btn-line:hover{background:var(--gold);color:var(--navy)}
+
+/* Header */
+.header{position:sticky;top:0;z-index:20;background:var(--navy);border-bottom:1px solid rgba(195,164,106,.35)}
+.header .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.brand{color:var(--white);font-weight:700;font-size:18px;letter-spacing:.01em}
+.brand span{color:var(--gold)}
+.header .btn{padding:11px 22px;font-size:14px}
+
+/* Hero */
+.hero{background:var(--navy);color:var(--white);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:64px;align-items:center;padding:88px 0 96px}
+.hero h1{font-size:clamp(34px,5vw,60px);line-height:1.08;font-weight:800;letter-spacing:-.02em;max-width:14ch}
+.hero p{margin:28px 0 40px;font-size:clamp(17px,2vw,21px);color:var(--gold-soft);max-width:34ch;font-weight:500}
+.hero-photo{position:relative}
+.hero-photo::before{content:"";position:absolute;inset:24px -24px -24px 24px;border:1px solid var(--gold);z-index:0}
+.ph{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;padding:24px;font-weight:700;font-size:17px;line-height:1.35}
+.ph small{font-weight:500;font-size:14px;opacity:.8}
+.ph svg{width:44px;height:44px;margin-bottom:8px;stroke:currentColor;fill:none;stroke-width:1.5}
+.hero-photo .ph{position:relative;z-index:1;width:100%;aspect-ratio:4/5;background:var(--navy-3);color:var(--gold-soft);border:1px dashed var(--gold)}
+.hero-photo img,.case img{width:100%;object-fit:cover}
+
+/* Sections */
+section{padding:96px 0}
+.sec-head{max-width:620px;margin-bottom:56px}
+.sec-head h2{font-size:clamp(28px,3.6vw,42px);line-height:1.15;font-weight:800;letter-spacing:-.01em;color:var(--navy)}
+.sec-head h2::after{content:"";display:block;width:56px;height:3px;background:var(--gold);margin-top:20px}
+.sec-head p{margin-top:20px;color:var(--muted);font-size:17px}
+
+/* Services */
+.services{background:var(--beige)}
+.service-list{display:grid;gap:0;border-top:1px solid rgba(11,31,58,.2)}
+.service{display:grid;grid-template-columns:1fr 1.4fr;gap:40px;padding:36px 0;border-bottom:1px solid rgba(11,31,58,.2)}
+.service h3{font-size:24px;font-weight:700;color:var(--navy);line-height:1.25}
+.service p{color:var(--muted);font-size:17px;max-width:56ch}
+
+/* Cases */
+.cases-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.case{background:var(--white);border:1px solid #e1e5ec;display:flex;flex-direction:column}
+.case .ph{aspect-ratio:3/2;background:var(--beige);color:var(--navy);border-bottom:1px dashed var(--gold)}
+.case-body{padding:28px;display:flex;flex-direction:column;gap:12px;flex:1;border-top:3px solid var(--gold)}
+.case .sector{font-size:14px;color:var(--muted);font-weight:600}
+.case h3{font-size:20px;line-height:1.3;color:var(--navy);font-weight:700}
+.case p{font-size:15px;color:var(--muted)}
+.case .result{margin-top:auto;padding-top:16px;font-weight:700;color:var(--navy);font-size:17px}
+
+/* Contacts */
+.contacts{background:var(--navy);color:var(--white);text-align:center}
+.contacts h2{font-size:clamp(28px,3.6vw,42px);font-weight:800;line-height:1.15}
+.contacts p{margin:18px auto 40px;color:var(--gold-soft);max-width:46ch;font-size:18px}
+.contact-btns{display:flex;flex-wrap:wrap;gap:16px;justify-content:center}
+.contact-btns .btn{min-width:190px}
+
+footer{background:#081628;color:rgba(255,255,255,.55);text-align:center;padding:24px 0;font-size:14px}
+
+/* Mobile */
+@media (max-width:900px){
+  .hero .wrap{grid-template-columns:1fr;gap:48px;padding:56px 0 72px}
+  .hero-photo{max-width:420px}
+  .hero-photo::before{inset:16px -12px -16px 12px}
+  .service{grid-template-columns:1fr;gap:12px;padding:28px 0}
+  .cases-grid{grid-template-columns:1fr}
+  section{padding:68px 0}
+  .sec-head{margin-bottom:36px}
+}
+@media (max-width:520px){
+  .header .wrap{height:64px}
+  .brand{font-size:16px}
+  .header .btn{padding:10px 16px;font-size:13px}
+  .hero .btn,.contact-btns .btn{width:100%}
+  .contact-btns{flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="header">
+  <div class="wrap">
+    <a href="#top" class="brand">Лиана <span>Самигуллина</span></a>
+    <a href="#contacts" class="btn btn-line">Связаться</a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <h1>Финансовый директор на аутсорсинге</h1>
+        <p>Порядок в финансах. Рост в цифрах. Опыт 14 лет</p>
+        <a href="#contacts" class="btn btn-gold">Обсудить задачу</a>
+      </div>
+      <div class="hero-photo">
+        <!-- Заменить на: <img src="foto.jpg" alt="Лиана Самигуллина"> -->
+        <div class="ph" role="img" aria-label="Место для фото"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"/><circle cx="9" cy="10.5" r="1.8"/><path d="M3 17l5-4.5 4 3.5 3-2.5 6 5"/></svg><span>Место для фото</span><small>Портрет Лианы, вертикальный кадр 4:5</small></div>
+      </div>
+    </div>
+  </div>
+
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Услуги</h2>
+        <p>Беру на себя финансовое управление компании без расходов на штатного директора.</p>
+      </div>
+      <div class="service-list">
+        <div class="service">
+          <h3>Управленческая отчётность</h3>
+          <p>Настраиваю учёт и выстраиваю отчёты: ОПиУ, ДДС, баланс. Вы видите реальную прибыль и деньги по каждому направлению бизнеса.</p>
+        </div>
+        <div class="service">
+          <h3>Финансовое планирование</h3>
+          <p>Бюджеты, прогноз денежного потока, финансовая модель. Решения о росте, найме и инвестициях опираются на расчёты.</p>
+        </div>
+        <div class="service">
+          <h3>Оптимизация налогов</h3>
+          <p>Анализирую структуру бизнеса и налоговую нагрузку, снижаю платежи законными способами и убираю налоговые риски.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cases" id="cases">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Кейсы</h2>
+        <p>Примеры задач, которые решены для компаний разного масштаба.</p>
+      </div>
+      <div class="cases-grid">
+        <article class="case">
+          <!-- Заменить на: <img src="case-1.jpg" alt="..."> -->
+          <div class="ph" role="img" aria-label="Место для фото"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"/><circle cx="9" cy="10.5" r="1.8"/><path d="M3 17l5-4.5 4 3.5 3-2.5 6 5"/></svg><span>Место для фото</span><small>Кейс 1, горизонтальный кадр 3:2</small></div>
+          <div class="case-body">
+            <span class="sector">Розничная сеть, 12 магазинов</span>
+            <h3>Прозрачная прибыль по каждой точке</h3>
+            <p>Учёт вёлся в разрозненных таблицах, убыточные магазины не были видны. Внедрила единую систему отчётов и закрыла три нерентабельные точки.</p>
+            <div class="result">Маржа выросла с 6% до 11%</div>
+          </div>
+        </article>
+        <article class="case">
+          <!-- Заменить на: <img src="case-2.jpg" alt="..."> -->
+          <div class="ph" role="img" aria-label="Место для фото"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"/><circle cx="9" cy="10.5" r="1.8"/><path d="M3 17l5-4.5 4 3.5 3-2.5 6 5"/></svg><span>Место для фото</span><small>Кейс 2, горизонтальный кадр 3:2</small></div>
+          <div class="case-body">
+            <span class="sector">IT-компания, 40 сотрудников</span>
+            <h3>Бюджет и прогноз денежного потока</h3>
+            <p>Выручка росла, а деньги на счетах заканчивались. Построила финансовую модель и график платежей на 12 месяцев вперёд.</p>
+            <div class="result">Кассовый разрыв устранён за 2 месяца</div>
+          </div>
+        </article>
+        <article class="case">
+          <!-- Заменить на: <img src="case-3.jpg" alt="..."> -->
+          <div class="ph" role="img" aria-label="Место для фото"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"/><circle cx="9" cy="10.5" r="1.8"/><path d="M3 17l5-4.5 4 3.5 3-2.5 6 5"/></svg><span>Место для фото</span><small>Кейс 3, горизонтальный кадр 3:2</small></div>
+          <div class="case-body">
+            <span class="sector">Производственная компания</span>
+            <h3>Законное снижение налоговой нагрузки</h3>
+            <p>Компания переплачивала из-за неудачной структуры бизнеса. Пересмотрела режимы налогообложения и договоры между юрлицами.</p>
+            <div class="result">Налоги снижены на 18% за год</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="contacts" id="contacts">
+    <div class="wrap">
+      <h2>Обсудим вашу задачу</h2>
+      <p>Напишите или позвоните. Отвечу в течение рабочего дня.</p>
+      <div class="contact-btns">
+        <a class="btn btn-gold" href="tel:+70000000000">Телефон</a>
+        <a class="btn btn-line" href="https://wa.me/70000000000" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn btn-line" href="https://t.me/username" target="_blank" rel="noopener">Telegram</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Лиана Самигуллина. Финансовый директор на аутсорсинге</div>
+</footer>
+
+</body>
+</html>
